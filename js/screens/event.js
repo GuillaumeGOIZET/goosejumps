@@ -23,7 +23,7 @@
 import {
   SPACE_TYPES, SHOW_EXAMPLE_CARD_NOTICE, EFFECTS, BONUS_MOVE, SPECIAL_BACK_CHANCE,
   currentPlayer, otherPlayers, getPlayer, drawCard, movePlayer, setPosition, nextTurn,
-  setEffect, skipNextTurn, nextSpaceOfType
+  setEffect, skipNextTurn, nextSpaceOfType, getMode
 } from '../game.js';
 import { esc, backButton, bindActions, moveSentence, fromTo, spaceName, spaceMark, spaces } from '../ui.js';
 import { sfx } from '../sound.js';
@@ -156,7 +156,7 @@ export function render(root, app, params) {
           <span class="tag">${kind}</span>
           <span class="event-card__small-mark" aria-hidden="true">${mark}</span>
         </div>
-        <h2 class="event-card__title">${esc(card.title)}</h2>
+        <h2 class="event-card__title">${esc(getMode() === 'general' && card.generalTitle ? card.generalTitle : card.title)}</h2>
         <p class="event-card__text">${esc(t(card.text, card.textFr || card.text))}</p>
         ${bonusMove > 0 ? `<p class="event-card__bonus">${t(`+ Move forward ${spaces(bonusMove)}!`, `+ Avance de ${spaces(bonusMove)} !`)}</p>` : ''}
         ${bonusMove < 0 ? `<p class="event-card__bonus event-card__bonus--back">${t(`− Move back ${spaces(bonusMove)}!`, `− Recule de ${spaces(bonusMove)} !`)}</p>` : ''}

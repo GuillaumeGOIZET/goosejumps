@@ -9,6 +9,7 @@ import { soundButton } from '../sound.js';
 import { installButton } from '../install.js';
 import { attachMascot } from '../mascot.js';
 import { t, getLang, setLang } from '../i18n.js';
+import { CATEGORIES, SPACE_TYPES } from '../game.js';
 
 export function render(root, app) {
   const inProgress = hasGameInProgress(app.state);
@@ -41,10 +42,7 @@ export function render(root, app) {
     </button>
 
     <div class="home__pills">
-      <span class="pill" style="--c: var(--web)">CODE</span>
-      <span class="pill" style="--c: var(--cyber)">CYBER SECURITY</span>
-      <span class="pill" style="--c: var(--design)">DESIGN</span>
-      <span class="pill" style="--c: var(--marketing)">MARKETING</span>
+      ${CATEGORIES.map((c) => `<span class="pill" style="--c: ${SPACE_TYPES[c].color}">${SPACE_TYPES[c].label.toUpperCase()}</span>`).join('')}
     </div>
 
     <div class="spacer"></div>
@@ -64,7 +62,7 @@ export function render(root, app) {
     play() {
       // Partie terminée : on en relance une avec les mêmes joueurs
       if (app.state.phase === 'finished') app.newGame();
-      else app.go('players');
+      else app.go('mode'); // d'abord le choix du mode de jeu
     },
     continue() {
       app.go(app.state.phase === 'order' ? 'order' : 'turn');

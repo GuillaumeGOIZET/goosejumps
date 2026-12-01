@@ -7,7 +7,7 @@
    augmenter CACHE_VERSION pour que les téléphones récupèrent la nouvelle version.
    ========================================================= */
 
-const CACHE_VERSION = 'v23';
+const CACHE_VERSION = 'v24';
 const CACHE_NAME = 'goose-jumps-' + CACHE_VERSION;
 
 // Tous les fichiers nécessaires pour jouer hors-ligne
@@ -33,6 +33,7 @@ const APP_FILES = [
   'js/mascot.js',
   'js/i18n.js',
   'js/screens/home.js',
+  'js/screens/mode.js',
   'js/screens/rules.js',
   'js/screens/players.js',
   'js/screens/order.js',
@@ -44,6 +45,7 @@ const APP_FILES = [
   'js/screens/victory.js',
 
   'data/questions.json',
+  'data/questions-general.json',
   'data/cards.json',
   'data/board.json',
 

@@ -33,12 +33,14 @@ docs/       (maquettes, schéma) → référence uniquement, ne pas servir
 ## Données fournies (`data/`)
 
 - `questions.json` : 160 questions validées par l'équipe. Structure `{ web|cyber|design|marketing: { easy: [...20], hard: [...20] } }`, chaque entrée a la forme `{ id, question, answer }`. **Ne pas modifier le contenu.**
+- `questions-general.json` : mode **culture générale** (160 questions + 12 questions éclair de Battle), chaque entrée en anglais (`question`, `answer`) et en français (`questionFr`, `answerFr`). Même plateau : web (bleu) = Français, cyber (rose) = Histoire-Géo, design (violet) = Maths / Sciences, marketing (jaune) = Loisirs.
 - `cards.json` : cartes Chance et Special **d'exemple**, chacune avec un champ `effect` exploitable par l'app, plus les questions éclair des Battles (3 par thème).
 - `board.json` : le type de chaque case du plateau physique, indexé par numéro de case (0 = start, 45 = finish), d'après le plateau final `docs/Plateau Goose Jumps 2.pdf`.
 
 ## Déroulé de la partie
 
 1. Les joueurs scannent le QR code et arrivent sur l'**accueil** (Play / Rules).
+   Au début d'une nouvelle partie, on choisit le **mode** : culture digitale (Code, Cyber Security, Design, Marketing, en anglais) ou culture générale (Français, Histoire-Géo, Maths / Sciences, Loisirs, en anglais ou en français). Voir `MODES` dans `js/game.js`.
 2. **Joueurs** : de 2 à 5. Chacun a un prénom et choisit une oie parmi 5 personnages (Sir Honk, Zippy, Daisy, Bowie, Queenie), une oie différente par joueur. Choisir une oie déjà prise échange les oies des deux joueurs.
 3. **Ordre de jeu** : chaque joueur lance le dé numérique une seule fois.
    - Le plus haut score commence, et les autres suivent par ordre décroissant.

@@ -15,7 +15,8 @@
 
 import {
   CATEGORIES, SPACE_TYPES, MOVES, TIMER_SECONDS, HELP_MOVE,
-  currentPlayer, getPlayer, otherPlayers, drawQuestion, movePlayer, nextTurn, hasEffect, setEffect
+  currentPlayer, getPlayer, otherPlayers, drawQuestion, movePlayer, nextTurn, hasEffect, setEffect,
+  questionText, answerText, getMode
 } from '../game.js';
 import { esc, backButton, bindActions, ICONS, spaces, moveSentence, fromTo, spaceName } from '../ui.js';
 import { sfx } from '../sound.js';
@@ -145,12 +146,12 @@ export function render(root, app, params) {
         <span class="tag" style="--tag-color: ${info.color}">${info.label.toUpperCase()}</span>
         <span class="question-card__level">${level === 'hard' ? 'Hard' : 'Easy'}${bonus ? ' · Bonus' : ''}${swap ? ' · Brain Swap' : ''}</span>
       </div>
-      <h1 class="card__question">${esc(question.question)}</h1>
+      <h1 class="card__question">${esc(questionText(question))}</h1>
       <div class="spacer"></div>
       ${phase === 'judge' ? `
         <div class="answer">
           <span class="label">${t('Answer', 'Réponse')}</span>
-          <span class="answer__text">${esc(question.answer)}</span>
+          <span class="answer__text">${esc(answerText(question))}</span>
         </div>` : ''}
     </div>
     <div class="timer-slot">${timerHTML()}</div>`;
@@ -183,7 +184,9 @@ export function render(root, app, params) {
       footer = `
       <div class="spacer"></div>
       <div class="footer-stack">
-        <p class="hint hint--center">${t(`Answer out loud! Others: stop the clock when ${name} is done.`, `Réponds à voix haute (en anglais) ! Les autres : arrêtez le chrono quand ${name} a fini.`)}</p>
+        <p class="hint hint--center">${getMode() === 'general'
+          ? t(`Answer out loud! Others: stop the clock when ${name} is done.`, `Réponds à voix haute ! Les autres : arrêtez le chrono quand ${name} a fini.`)
+          : t(`Answer out loud, in English! Others: stop the clock when ${name} is done.`, `Réponds à voix haute, en anglais ! Les autres : arrêtez le chrono quand ${name} a fini.`)}</p>
         <button type="button" class="btn btn--cream btn--sm" data-action="reveal">${t('SHOW ANSWER', 'VOIR LA RÉPONSE')}</button>
       </div>`;
     }

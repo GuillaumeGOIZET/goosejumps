@@ -11,7 +11,7 @@
    appelée automatiquement quand on change d'écran.
    ========================================================= */
 
-import { loadData } from './game.js';
+import { loadData, setMode } from './game.js';
 import { loadState, saveState, createState, hasGameInProgress } from './state.js';
 import { enterScreen } from './motion.js';
 import { setScreen } from './sound.js';
@@ -19,6 +19,7 @@ import './install.js';
 import { t } from './i18n.js'; // bouton « Install the app » (écoute le navigateur dès le chargement)
 
 import * as home from './screens/home.js';
+import * as mode from './screens/mode.js';
 import * as rules from './screens/rules.js';
 import * as players from './screens/players.js';
 import * as order from './screens/order.js';
@@ -29,7 +30,7 @@ import * as battle from './screens/battle.js';
 import * as ranking from './screens/ranking.js';
 import * as victory from './screens/victory.js';
 
-const SCREENS = { home, rules, players, order, turn, question, event, battle, ranking, victory };
+const SCREENS = { home, mode, rules, players, order, turn, question, event, battle, ranking, victory };
 
 const root = document.getElementById('app');
 let cleanup = null;
@@ -88,11 +89,11 @@ export const app = {
     saveState(app.state);
   },
 
-  /** Nouvelle partie : on garde les joueurs (prénoms, oies) mais on remet tout à zéro */
+  /** Nouvelle partie : on garde les joueurs (prénoms, oies) et le dernier mode, on remet tout à zéro */
   newGame() {
-    app.state = createState(app.state.players);
+    app.state = createState(app.state.players, app.state.mode);
     app.save();
-    app.go('players');
+    app.go('mode'); // choix : culture digitale ou culture générale
   }
 };
 
@@ -110,6 +111,7 @@ async function start() {
     return;
   }
   app.state = loadState();
+  setMode(app.state.mode); // noms des catégories et questions du mode de la partie
 
   // Après une mise à jour automatique, on revient sur l'écran où on était
   let resume = null;

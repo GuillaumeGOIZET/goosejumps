@@ -116,7 +116,7 @@ export function render(root, app) {
     back() {
       cleanNames();
       app.save();
-      app.go('home');
+      app.go('mode');
     },
     select({ id }) {
       cleanNames();

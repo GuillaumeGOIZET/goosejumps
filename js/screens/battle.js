@@ -7,7 +7,7 @@
 
 import { gooseImg } from '../goose.js';
 import {
-  CATEGORIES, SPACE_TYPES, BATTLE_WIN_MOVE,
+  CATEGORIES, SPACE_TYPES, BATTLE_WIN_MOVE, questionText, answerText, getMode,
   currentPlayer, otherPlayers, getPlayer, drawBattleQuestion, movePlayer, nextTurn
 } from '../game.js';
 import { esc, backButton, bindActions, moveSentence, spaceName } from '../ui.js';
@@ -75,11 +75,11 @@ export function render(root, app) {
           <span class="tag">${info.label.toUpperCase()}</span>
           <span class="battle-card__kind">${t('SPEED QUESTION', 'QUESTION ÉCLAIR')}</span>
         </div>
-        <h1 class="battle-card__question">${esc(question.question)}</h1>
+        <h1 class="battle-card__question">${esc(questionText(question))}</h1>
         ${phase === 'winner' ? `
           <div class="answer">
             <span class="label">${t('Answer', 'Réponse')}</span>
-            <span class="answer__text">${esc(question.answer)}</span>
+            <span class="answer__text">${esc(answerText(question))}</span>
           </div>` : ''}
       </div>`;
     }
@@ -105,7 +105,9 @@ export function render(root, app) {
     if (phase === 'question') {
       return `
       <div class="footer-stack">
-        <p class="hint hint--center">${t('First to shout the right answer in English wins!', 'Le premier qui crie la bonne réponse en anglais gagne !')}</p>
+        <p class="hint hint--center">${getMode() === 'general'
+          ? t('First to shout the right answer wins!', 'Le premier qui crie la bonne réponse gagne !')
+          : t('First to shout the right answer in English wins!', 'Le premier qui crie la bonne réponse en anglais gagne !')}</p>
         <button type="button" class="btn btn--cream btn--battle btn--sm" data-action="reveal">${t('SHOW ANSWER', 'VOIR LA RÉPONSE')}</button>
       </div>`;
     }

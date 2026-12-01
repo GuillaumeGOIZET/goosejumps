@@ -1,0 +1,1229 @@
+{
+ "_note": "General knowledge mode. Keys follow the board colours: web = French / Français (blue), cyber = History & Geography / Histoire-Géo (pink), design = Maths & Science / Maths-Sciences (purple), marketing = Leisure / Loisirs (yellow). Each question exists in English (question, answer) and French (questionFr, answerFr).",
+ "web": {
+  "easy": [
+   {
+    "id": "gk-fr-easy-01",
+    "question": "What is the plural of the French word « cheval »?",
+    "questionFr": "Quel est le pluriel de « cheval » ?",
+    "answer": "Chevaux.",
+    "answerFr": "Chevaux."
+   },
+   {
+    "id": "gk-fr-easy-02",
+    "question": "Who wrote « Les Misérables »?",
+    "questionFr": "Qui a écrit « Les Misérables » ?",
+    "answer": "Victor Hugo.",
+    "answerFr": "Victor Hugo."
+   },
+   {
+    "id": "gk-fr-easy-03",
+    "question": "What is the opposite of the French word « grand »?",
+    "questionFr": "Quel est le contraire de « grand » ?",
+    "answer": "Petit.",
+    "answerFr": "Petit."
+   },
+   {
+    "id": "gk-fr-easy-04",
+    "question": "How many letters are there in the French alphabet?",
+    "questionFr": "Combien de lettres compte l'alphabet français ?",
+    "answer": "26.",
+    "answerFr": "26."
+   },
+   {
+    "id": "gk-fr-easy-05",
+    "question": "In French, is the word « table » masculine or feminine?",
+    "questionFr": "Le mot « table » est-il masculin ou féminin ?",
+    "answer": "Feminine: « la table ».",
+    "answerFr": "Féminin : « la table »."
+   },
+   {
+    "id": "gk-fr-easy-06",
+    "question": "Who wrote the fables « Le Corbeau et le Renard » and « La Cigale et la Fourmi »?",
+    "questionFr": "Qui a écrit les fables « Le Corbeau et le Renard » et « La Cigale et la Fourmi » ?",
+    "answer": "Jean de La Fontaine.",
+    "answerFr": "Jean de La Fontaine."
+   },
+   {
+    "id": "gk-fr-easy-07",
+    "question": "What is the French word for « book »?",
+    "questionFr": "Comment dit-on « book » en français ?",
+    "answer": "« Livre » (un livre).",
+    "answerFr": "Un livre."
+   },
+   {
+    "id": "gk-fr-easy-08",
+    "question": "Which punctuation mark ends a question?",
+    "questionFr": "Quel signe de ponctuation termine une question ?",
+    "answer": "The question mark (?).",
+    "answerFr": "Le point d'interrogation (?)."
+   },
+   {
+    "id": "gk-fr-easy-09",
+    "question": "What is the infinitive of the French verb in « nous mangeons »?",
+    "questionFr": "Quel est l'infinitif de « nous mangeons » ?",
+    "answer": "« Manger ».",
+    "answerFr": "Manger."
+   },
+   {
+    "id": "gk-fr-easy-10",
+    "question": "Who wrote « Le Petit Prince » (The Little Prince)?",
+    "questionFr": "Qui a écrit « Le Petit Prince » ?",
+    "answer": "Antoine de Saint-Exupéry.",
+    "answerFr": "Antoine de Saint-Exupéry."
+   },
+   {
+    "id": "gk-fr-easy-11",
+    "question": "What do we call a word that has the same meaning as another word?",
+    "questionFr": "Comment appelle-t-on un mot qui a le même sens qu'un autre ?",
+    "answer": "A synonym.",
+    "answerFr": "Un synonyme."
+   },
+   {
+    "id": "gk-fr-easy-12",
+    "question": "How many syllables are there in the French word « chocolat »?",
+    "questionFr": "Combien de syllabes y a-t-il dans le mot « chocolat » ?",
+    "answer": "3: cho-co-lat.",
+    "answerFr": "3 : cho-co-lat."
+   },
+   {
+    "id": "gk-fr-easy-13",
+    "question": "What is the feminine of the French word « acteur »?",
+    "questionFr": "Quel est le féminin de « acteur » ?",
+    "answer": "« Actrice ».",
+    "answerFr": "Actrice."
+   },
+   {
+    "id": "gk-fr-easy-14",
+    "question": "Which accent is on the « é » of the French word « été »?",
+    "questionFr": "Quel accent porte le « é » de « été » ?",
+    "answer": "The acute accent (accent aigu).",
+    "answerFr": "L'accent aigu."
+   },
+   {
+    "id": "gk-fr-easy-15",
+    "question": "Which famous French playwright wrote « L'Avare » (The Miser)?",
+    "questionFr": "Quel célèbre auteur de théâtre a écrit « L'Avare » ?",
+    "answer": "Molière.",
+    "answerFr": "Molière."
+   },
+   {
+    "id": "gk-fr-easy-16",
+    "question": "What is the past participle of the French verb « finir »?",
+    "questionFr": "Quel est le participe passé de « finir » ?",
+    "answer": "« Fini ».",
+    "answerFr": "Fini."
+   },
+   {
+    "id": "gk-fr-easy-17",
+    "question": "Complete the French proverb: « Petit à petit, l'oiseau fait son … »",
+    "questionFr": "Complète le proverbe : « Petit à petit, l'oiseau fait son … »",
+    "answer": "« … nid » (nest).",
+    "answerFr": "… nid."
+   },
+   {
+    "id": "gk-fr-easy-18",
+    "question": "What type of word is the French word « rapidement »: noun, verb or adverb?",
+    "questionFr": "Quelle est la nature du mot « rapidement » : nom, verbe ou adverbe ?",
+    "answer": "An adverb.",
+    "answerFr": "Un adverbe."
+   },
+   {
+    "id": "gk-fr-easy-19",
+    "question": "What is the French word for « goose »?",
+    "questionFr": "Comment dit-on « goose » en français ?",
+    "answer": "« Une oie ».",
+    "answerFr": "Une oie."
+   },
+   {
+    "id": "gk-fr-easy-20",
+    "question": "Which French writer created the gentleman thief Arsène Lupin?",
+    "questionFr": "Quel écrivain français a créé le gentleman cambrioleur Arsène Lupin ?",
+    "answer": "Maurice Leblanc.",
+    "answerFr": "Maurice Leblanc."
+   }
+  ],
+  "hard": [
+   {
+    "id": "gk-fr-hard-01",
+    "question": "What is the plural of the French word « œil » (eye)?",
+    "questionFr": "Quel est le pluriel de « œil » ?",
+    "answer": "« Yeux ».",
+    "answerFr": "Yeux."
+   },
+   {
+    "id": "gk-fr-hard-02",
+    "question": "Who wrote the novel « Germinal »?",
+    "questionFr": "Qui a écrit le roman « Germinal » ?",
+    "answer": "Émile Zola.",
+    "answerFr": "Émile Zola."
+   },
+   {
+    "id": "gk-fr-hard-03",
+    "question": "In the French sentence « Je lui parle », what does « lui » replace?",
+    "questionFr": "Dans « Je lui parle », quelle est la fonction de « lui » ?",
+    "answer": "An indirect object: « à + a person » (COI).",
+    "answerFr": "Complément d'objet indirect (COI) : « à + quelqu'un »."
+   },
+   {
+    "id": "gk-fr-hard-04",
+    "question": "Complete with the subjunctive of « être »: « Il faut que je … »",
+    "questionFr": "Complète avec le subjonctif de « être » : « Il faut que je … »",
+    "answer": "« … sois ».",
+    "answerFr": "… sois."
+   },
+   {
+    "id": "gk-fr-hard-05",
+    "question": "What is a palindrome? Give a French example.",
+    "questionFr": "Qu'est-ce qu'un palindrome ? Donne un exemple.",
+    "answer": "A word that reads the same both ways, like « radar » or « kayak ».",
+    "answerFr": "Un mot qui se lit dans les deux sens, comme « radar » ou « kayak »."
+   },
+   {
+    "id": "gk-fr-hard-06",
+    "question": "Which figure of speech compares two things using « comme » (like)?",
+    "questionFr": "Quelle figure de style compare deux éléments avec « comme » ?",
+    "answer": "A simile (« la comparaison »).",
+    "answerFr": "La comparaison."
+   },
+   {
+    "id": "gk-fr-hard-07",
+    "question": "Who wrote the poetry collection « Les Fleurs du mal »?",
+    "questionFr": "Qui a écrit le recueil « Les Fleurs du mal » ?",
+    "answer": "Charles Baudelaire.",
+    "answerFr": "Charles Baudelaire."
+   },
+   {
+    "id": "gk-fr-hard-08",
+    "question": "Conjugate the French verb « aller » with « nous » in the simple future.",
+    "questionFr": "Conjugue « aller » avec « nous » au futur simple.",
+    "answer": "« Nous irons ».",
+    "answerFr": "Nous irons."
+   },
+   {
+    "id": "gk-fr-hard-09",
+    "question": "What is the past participle of the French verb « naître » (to be born)?",
+    "questionFr": "Quel est le participe passé de « naître » ?",
+    "answer": "« Né ».",
+    "answerFr": "Né."
+   },
+   {
+    "id": "gk-fr-hard-10",
+    "question": "In which century did Molière live?",
+    "questionFr": "À quel siècle a vécu Molière ?",
+    "answer": "The 17th century (1622-1673).",
+    "answerFr": "Au XVIIe siècle (1622-1673)."
+   },
+   {
+    "id": "gk-fr-hard-11",
+    "question": "In French poetry, what is an « alexandrin »?",
+    "questionFr": "En poésie, qu'est-ce qu'un alexandrin ?",
+    "answer": "A line of 12 syllables.",
+    "answerFr": "Un vers de 12 syllabes."
+   },
+   {
+    "id": "gk-fr-hard-12",
+    "question": "Which is correct in French: « Ils se sont parlé » or « Ils se sont parlés »?",
+    "questionFr": "Laquelle est correcte : « Ils se sont parlé » ou « Ils se sont parlés » ?",
+    "answer": "« Ils se sont parlé »: you speak TO someone, so no agreement.",
+    "answerFr": "« Ils se sont parlé » : on parle À quelqu'un, donc pas d'accord."
+   },
+   {
+    "id": "gk-fr-hard-13",
+    "question": "Which French institution, founded in 1635, watches over the French language?",
+    "questionFr": "Quelle institution, fondée en 1635, veille sur la langue française ?",
+    "answer": "L'Académie française.",
+    "answerFr": "L'Académie française."
+   },
+   {
+    "id": "gk-fr-hard-14",
+    "question": "What does the French expression « poser un lapin » mean?",
+    "questionFr": "Que signifie l'expression « poser un lapin » ?",
+    "answer": "To stand someone up: not to come to a meeting.",
+    "answerFr": "Ne pas venir à un rendez-vous."
+   },
+   {
+    "id": "gk-fr-hard-15",
+    "question": "What is the « passé simple » of the French verb « faire » with « il »?",
+    "questionFr": "Quel est le passé simple de « faire » avec « il » ?",
+    "answer": "« Il fit ».",
+    "answerFr": "Il fit."
+   },
+   {
+    "id": "gk-fr-hard-16",
+    "question": "Who wrote the philosophical tale « Candide »?",
+    "questionFr": "Qui a écrit le conte philosophique « Candide » ?",
+    "answer": "Voltaire.",
+    "answerFr": "Voltaire."
+   },
+   {
+    "id": "gk-fr-hard-17",
+    "question": "What is the plural of the French word « festival »?",
+    "questionFr": "Quel est le pluriel de « festival » ?",
+    "answer": "« Festivals »: an exception to the -al → -aux rule.",
+    "answerFr": "Festivals : une exception à la règle -al → -aux."
+   },
+   {
+    "id": "gk-fr-hard-18",
+    "question": "Which literary movement is Victor Hugo the leader of?",
+    "questionFr": "De quel mouvement littéraire Victor Hugo est-il le chef de file ?",
+    "answer": "Romanticism (« le romantisme »).",
+    "answerFr": "Le romantisme."
+   },
+   {
+    "id": "gk-fr-hard-19",
+    "question": "In French, what is the difference between « a » and « à »?",
+    "questionFr": "Quelle est la différence entre « a » et « à » ?",
+    "answer": "« a » is the verb « avoir »; « à » is a preposition.",
+    "answerFr": "« a » est le verbe avoir ; « à » est une préposition."
+   },
+   {
+    "id": "gk-fr-hard-20",
+    "question": "Which novel by Alexandre Dumas features d'Artagnan?",
+    "questionFr": "Quel roman d'Alexandre Dumas met en scène d'Artagnan ?",
+    "answer": "« Les Trois Mousquetaires » (The Three Musketeers).",
+    "answerFr": "« Les Trois Mousquetaires »."
+   }
+  ]
+ },
+ "cyber": {
+  "easy": [
+   {
+    "id": "gk-hg-easy-01",
+    "question": "What is the capital of France?",
+    "questionFr": "Quelle est la capitale de la France ?",
+    "answer": "Paris.",
+    "answerFr": "Paris."
+   },
+   {
+    "id": "gk-hg-easy-02",
+    "question": "What is the longest river entirely in France?",
+    "questionFr": "Quel est le plus long fleuve entièrement français ?",
+    "answer": "The Loire.",
+    "answerFr": "La Loire."
+   },
+   {
+    "id": "gk-hg-easy-03",
+    "question": "In which year did the French Revolution begin?",
+    "questionFr": "En quelle année a commencé la Révolution française ?",
+    "answer": "1789.",
+    "answerFr": "En 1789."
+   },
+   {
+    "id": "gk-hg-easy-04",
+    "question": "On which continent is Brazil?",
+    "questionFr": "Sur quel continent se trouve le Brésil ?",
+    "answer": "South America.",
+    "answerFr": "L'Amérique du Sud."
+   },
+   {
+    "id": "gk-hg-easy-05",
+    "question": "Who was the first man to walk on the Moon?",
+    "questionFr": "Qui a été le premier homme à marcher sur la Lune ?",
+    "answer": "Neil Armstrong, in 1969.",
+    "answerFr": "Neil Armstrong, en 1969."
+   },
+   {
+    "id": "gk-hg-easy-06",
+    "question": "What is the capital of Italy?",
+    "questionFr": "Quelle est la capitale de l'Italie ?",
+    "answer": "Rome.",
+    "answerFr": "Rome."
+   },
+   {
+    "id": "gk-hg-easy-07",
+    "question": "Which ocean lies between Europe and America?",
+    "questionFr": "Quel océan sépare l'Europe de l'Amérique ?",
+    "answer": "The Atlantic Ocean.",
+    "answerFr": "L'océan Atlantique."
+   },
+   {
+    "id": "gk-hg-easy-08",
+    "question": "Which French emperor was defeated at Waterloo in 1815?",
+    "questionFr": "Quel empereur français a été battu à Waterloo en 1815 ?",
+    "answer": "Napoleon I (Napoléon Bonaparte).",
+    "answerFr": "Napoléon Ier (Napoléon Bonaparte)."
+   },
+   {
+    "id": "gk-hg-easy-09",
+    "question": "What is the highest mountain in the world?",
+    "questionFr": "Quelle est la plus haute montagne du monde ?",
+    "answer": "Mount Everest (about 8,849 m).",
+    "answerFr": "L'Everest (environ 8 849 m)."
+   },
+   {
+    "id": "gk-hg-easy-10",
+    "question": "What is the largest country in the world by area?",
+    "questionFr": "Quel est le plus grand pays du monde par la superficie ?",
+    "answer": "Russia.",
+    "answerFr": "La Russie."
+   },
+   {
+    "id": "gk-hg-easy-11",
+    "question": "In which country are the pyramids of Giza?",
+    "questionFr": "Dans quel pays se trouvent les pyramides de Gizeh ?",
+    "answer": "Egypt.",
+    "answerFr": "En Égypte."
+   },
+   {
+    "id": "gk-hg-easy-12",
+    "question": "Which famous wall fell in 1989?",
+    "questionFr": "Quel mur célèbre est tombé en 1989 ?",
+    "answer": "The Berlin Wall.",
+    "answerFr": "Le mur de Berlin."
+   },
+   {
+    "id": "gk-hg-easy-13",
+    "question": "What is the capital of Spain?",
+    "questionFr": "Quelle est la capitale de l'Espagne ?",
+    "answer": "Madrid.",
+    "answerFr": "Madrid."
+   },
+   {
+    "id": "gk-hg-easy-14",
+    "question": "What is the largest ocean in the world?",
+    "questionFr": "Quel est le plus grand océan du monde ?",
+    "answer": "The Pacific Ocean.",
+    "answerFr": "L'océan Pacifique."
+   },
+   {
+    "id": "gk-hg-easy-15",
+    "question": "Who was the first President of the United States?",
+    "questionFr": "Qui a été le premier président des États-Unis ?",
+    "answer": "George Washington.",
+    "answerFr": "George Washington."
+   },
+   {
+    "id": "gk-hg-easy-16",
+    "question": "Which famous Paris tower was built for the 1889 World's Fair?",
+    "questionFr": "Quelle célèbre tour de Paris a été construite pour l'Exposition universelle de 1889 ?",
+    "answer": "The Eiffel Tower.",
+    "answerFr": "La tour Eiffel."
+   },
+   {
+    "id": "gk-hg-easy-17",
+    "question": "Which river flows through Paris?",
+    "questionFr": "Quel fleuve traverse Paris ?",
+    "answer": "The Seine.",
+    "answerFr": "La Seine."
+   },
+   {
+    "id": "gk-hg-easy-18",
+    "question": "In which year did World War II end?",
+    "questionFr": "En quelle année s'est terminée la Seconde Guerre mondiale ?",
+    "answer": "1945.",
+    "answerFr": "En 1945."
+   },
+   {
+    "id": "gk-hg-easy-19",
+    "question": "Which European country is shaped like a boot?",
+    "questionFr": "Quel pays d'Europe a la forme d'une botte ?",
+    "answer": "Italy.",
+    "answerFr": "L'Italie."
+   },
+   {
+    "id": "gk-hg-easy-20",
+    "question": "What is the capital of the United Kingdom?",
+    "questionFr": "Quelle est la capitale du Royaume-Uni ?",
+    "answer": "London.",
+    "answerFr": "Londres."
+   }
+  ],
+  "hard": [
+   {
+    "id": "gk-hg-hard-01",
+    "question": "Which French king was guillotined in 1793?",
+    "questionFr": "Quel roi de France a été guillotiné en 1793 ?",
+    "answer": "Louis XVI.",
+    "answerFr": "Louis XVI."
+   },
+   {
+    "id": "gk-hg-hard-02",
+    "question": "What is the capital of Australia?",
+    "questionFr": "Quelle est la capitale de l'Australie ?",
+    "answer": "Canberra.",
+    "answerFr": "Canberra."
+   },
+   {
+    "id": "gk-hg-hard-03",
+    "question": "In which year did Christopher Columbus reach the Americas?",
+    "questionFr": "En quelle année Christophe Colomb est-il arrivé en Amérique ?",
+    "answer": "1492.",
+    "answerFr": "En 1492."
+   },
+   {
+    "id": "gk-hg-hard-04",
+    "question": "Which treaty officially ended World War I in 1919?",
+    "questionFr": "Quel traité a officiellement mis fin à la Première Guerre mondiale en 1919 ?",
+    "answer": "The Treaty of Versailles.",
+    "answerFr": "Le traité de Versailles."
+   },
+   {
+    "id": "gk-hg-hard-05",
+    "question": "Which French general led Free France during World War II and later became president?",
+    "questionFr": "Quel général a dirigé la France libre pendant la Seconde Guerre mondiale, puis est devenu président ?",
+    "answer": "Charles de Gaulle.",
+    "answerFr": "Charles de Gaulle."
+   },
+   {
+    "id": "gk-hg-hard-06",
+    "question": "What is the capital of Canada?",
+    "questionFr": "Quelle est la capitale du Canada ?",
+    "answer": "Ottawa.",
+    "answerFr": "Ottawa."
+   },
+   {
+    "id": "gk-hg-hard-07",
+    "question": "In which year did euro coins and notes come into circulation?",
+    "questionFr": "En quelle année les pièces et billets en euros ont-ils été mis en circulation ?",
+    "answer": "2002.",
+    "answerFr": "En 2002."
+   },
+   {
+    "id": "gk-hg-hard-08",
+    "question": "Which civilization built Machu Picchu?",
+    "questionFr": "Quelle civilisation a construit le Machu Picchu ?",
+    "answer": "The Incas.",
+    "answerFr": "Les Incas."
+   },
+   {
+    "id": "gk-hg-hard-09",
+    "question": "Which strait separates Europe from Africa?",
+    "questionFr": "Quel détroit sépare l'Europe de l'Afrique ?",
+    "answer": "The Strait of Gibraltar.",
+    "answerFr": "Le détroit de Gibraltar."
+   },
+   {
+    "id": "gk-hg-hard-10",
+    "question": "Which queen of France, wife of Louis XVI, was executed in 1793?",
+    "questionFr": "Quelle reine de France, épouse de Louis XVI, a été exécutée en 1793 ?",
+    "answer": "Marie-Antoinette.",
+    "answerFr": "Marie-Antoinette."
+   },
+   {
+    "id": "gk-hg-hard-11",
+    "question": "What is the smallest country in the world?",
+    "questionFr": "Quel est le plus petit pays du monde ?",
+    "answer": "Vatican City.",
+    "answerFr": "Le Vatican."
+   },
+   {
+    "id": "gk-hg-hard-12",
+    "question": "In which year did the construction of the Berlin Wall begin?",
+    "questionFr": "En quelle année a commencé la construction du mur de Berlin ?",
+    "answer": "1961.",
+    "answerFr": "En 1961."
+   },
+   {
+    "id": "gk-hg-hard-13",
+    "question": "Which explorer led the first expedition around the world (1519-1522)?",
+    "questionFr": "Quel explorateur a dirigé la première expédition autour du monde (1519-1522) ?",
+    "answer": "Ferdinand Magellan (finished by Elcano).",
+    "answerFr": "Fernand de Magellan (terminée par Elcano)."
+   },
+   {
+    "id": "gk-hg-hard-14",
+    "question": "What is the highest mountain in Western Europe?",
+    "questionFr": "Quel est le plus haut sommet d'Europe de l'Ouest ?",
+    "answer": "Mont Blanc (about 4,806 m).",
+    "answerFr": "Le mont Blanc (environ 4 806 m)."
+   },
+   {
+    "id": "gk-hg-hard-15",
+    "question": "Which French king was called the « Sun King »?",
+    "questionFr": "Quel roi de France était surnommé le « Roi-Soleil » ?",
+    "answer": "Louis XIV.",
+    "answerFr": "Louis XIV."
+   },
+   {
+    "id": "gk-hg-hard-16",
+    "question": "What is the capital of Brazil?",
+    "questionFr": "Quelle est la capitale du Brésil ?",
+    "answer": "Brasília.",
+    "answerFr": "Brasília."
+   },
+   {
+    "id": "gk-hg-hard-17",
+    "question": "In which city was the US Declaration of Independence signed in 1776?",
+    "questionFr": "Dans quelle ville a été signée la Déclaration d'indépendance des États-Unis en 1776 ?",
+    "answer": "Philadelphia.",
+    "answerFr": "À Philadelphie."
+   },
+   {
+    "id": "gk-hg-hard-18",
+    "question": "What is the largest hot desert in the world?",
+    "questionFr": "Quel est le plus grand désert chaud du monde ?",
+    "answer": "The Sahara.",
+    "answerFr": "Le Sahara."
+   },
+   {
+    "id": "gk-hg-hard-19",
+    "question": "Which battle in 1066 made William the Conqueror king of England?",
+    "questionFr": "Quelle bataille de 1066 a fait de Guillaume le Conquérant le roi d'Angleterre ?",
+    "answer": "The Battle of Hastings.",
+    "answerFr": "La bataille d'Hastings."
+   },
+   {
+    "id": "gk-hg-hard-20",
+    "question": "Which river is the longest in the world: the Nile or the Amazon?",
+    "questionFr": "Quel fleuve est le plus long du monde : le Nil ou l'Amazone ?",
+    "answer": "It depends on how it is measured: usually the Nile, but some studies say the Amazon. Both answers are accepted.",
+    "answerFr": "Cela dépend de la mesure : souvent le Nil, mais certaines études disent l'Amazone. Les deux réponses sont acceptées."
+   }
+  ]
+ },
+ "design": {
+  "easy": [
+   {
+    "id": "gk-ms-easy-01",
+    "question": "How much is 7 × 8?",
+    "questionFr": "Combien font 7 × 8 ?",
+    "answer": "56.",
+    "answerFr": "56."
+   },
+   {
+    "id": "gk-ms-easy-02",
+    "question": "What is the chemical formula of water?",
+    "questionFr": "Quelle est la formule chimique de l'eau ?",
+    "answer": "H2O.",
+    "answerFr": "H2O."
+   },
+   {
+    "id": "gk-ms-easy-03",
+    "question": "How many sides does a hexagon have?",
+    "questionFr": "Combien de côtés a un hexagone ?",
+    "answer": "6.",
+    "answerFr": "6."
+   },
+   {
+    "id": "gk-ms-easy-04",
+    "question": "Which planet is the closest to the Sun?",
+    "questionFr": "Quelle planète est la plus proche du Soleil ?",
+    "answer": "Mercury.",
+    "answerFr": "Mercure."
+   },
+   {
+    "id": "gk-ms-easy-05",
+    "question": "At what temperature does water boil at sea level?",
+    "questionFr": "À quelle température l'eau bout-elle au niveau de la mer ?",
+    "answer": "100 °C.",
+    "answerFr": "100 °C."
+   },
+   {
+    "id": "gk-ms-easy-06",
+    "question": "How many minutes are there in 2 hours?",
+    "questionFr": "Combien y a-t-il de minutes dans 2 heures ?",
+    "answer": "120.",
+    "answerFr": "120."
+   },
+   {
+    "id": "gk-ms-easy-07",
+    "question": "Which gas do plants take from the air for photosynthesis?",
+    "questionFr": "Quel gaz les plantes prennent-elles dans l'air pour la photosynthèse ?",
+    "answer": "Carbon dioxide (CO2).",
+    "answerFr": "Le dioxyde de carbone (CO2)."
+   },
+   {
+    "id": "gk-ms-easy-08",
+    "question": "What is half of 250?",
+    "questionFr": "Quelle est la moitié de 250 ?",
+    "answer": "125.",
+    "answerFr": "125."
+   },
+   {
+    "id": "gk-ms-easy-09",
+    "question": "How many legs does a spider have?",
+    "questionFr": "Combien de pattes a une araignée ?",
+    "answer": "8.",
+    "answerFr": "8."
+   },
+   {
+    "id": "gk-ms-easy-10",
+    "question": "What is the largest planet in the solar system?",
+    "questionFr": "Quelle est la plus grande planète du système solaire ?",
+    "answer": "Jupiter.",
+    "answerFr": "Jupiter."
+   },
+   {
+    "id": "gk-ms-easy-11",
+    "question": "How much is 15 + 27?",
+    "questionFr": "Combien font 15 + 27 ?",
+    "answer": "42.",
+    "answerFr": "42."
+   },
+   {
+    "id": "gk-ms-easy-12",
+    "question": "Which organ pumps blood through the body?",
+    "questionFr": "Quel organe fait circuler le sang dans le corps ?",
+    "answer": "The heart.",
+    "answerFr": "Le cœur."
+   },
+   {
+    "id": "gk-ms-easy-13",
+    "question": "How many degrees are there in a right angle?",
+    "questionFr": "Combien de degrés mesure un angle droit ?",
+    "answer": "90°.",
+    "answerFr": "90°."
+   },
+   {
+    "id": "gk-ms-easy-14",
+    "question": "What is the closest star to the Earth?",
+    "questionFr": "Quelle est l'étoile la plus proche de la Terre ?",
+    "answer": "The Sun.",
+    "answerFr": "Le Soleil."
+   },
+   {
+    "id": "gk-ms-easy-15",
+    "question": "How much is 100 divided by 4?",
+    "questionFr": "Combien font 100 divisé par 4 ?",
+    "answer": "25.",
+    "answerFr": "25."
+   },
+   {
+    "id": "gk-ms-easy-16",
+    "question": "What do we call an animal that eats only plants?",
+    "questionFr": "Comment appelle-t-on un animal qui ne mange que des plantes ?",
+    "answer": "A herbivore.",
+    "answerFr": "Un herbivore."
+   },
+   {
+    "id": "gk-ms-easy-17",
+    "question": "How many centimetres are there in one metre?",
+    "questionFr": "Combien y a-t-il de centimètres dans un mètre ?",
+    "answer": "100.",
+    "answerFr": "100."
+   },
+   {
+    "id": "gk-ms-easy-18",
+    "question": "What is the solid form of water called?",
+    "questionFr": "Comment appelle-t-on l'eau à l'état solide ?",
+    "answer": "Ice.",
+    "answerFr": "La glace."
+   },
+   {
+    "id": "gk-ms-easy-19",
+    "question": "About how many bones does an adult human have?",
+    "questionFr": "Combien d'os a environ un adulte ?",
+    "answer": "206.",
+    "answerFr": "206."
+   },
+   {
+    "id": "gk-ms-easy-20",
+    "question": "What is the perimeter of a square with 5 cm sides?",
+    "questionFr": "Quel est le périmètre d'un carré de 5 cm de côté ?",
+    "answer": "20 cm.",
+    "answerFr": "20 cm."
+   }
+  ],
+  "hard": [
+   {
+    "id": "gk-ms-hard-01",
+    "question": "What is the square root of 144?",
+    "questionFr": "Quelle est la racine carrée de 144 ?",
+    "answer": "12.",
+    "answerFr": "12."
+   },
+   {
+    "id": "gk-ms-hard-02",
+    "question": "What is the chemical symbol for gold?",
+    "questionFr": "Quel est le symbole chimique de l'or ?",
+    "answer": "Au.",
+    "answerFr": "Au."
+   },
+   {
+    "id": "gk-ms-hard-03",
+    "question": "What is the value of π (pi) to two decimal places?",
+    "questionFr": "Quelle est la valeur de π (pi) avec deux décimales ?",
+    "answer": "3.14.",
+    "answerFr": "3,14."
+   },
+   {
+    "id": "gk-ms-hard-04",
+    "question": "Who formulated the theory of relativity?",
+    "questionFr": "Qui a formulé la théorie de la relativité ?",
+    "answer": "Albert Einstein.",
+    "answerFr": "Albert Einstein."
+   },
+   {
+    "id": "gk-ms-hard-05",
+    "question": "What is the formula for the area of a circle?",
+    "questionFr": "Quelle est la formule de l'aire d'un disque ?",
+    "answer": "π × r² (pi times the radius squared).",
+    "answerFr": "π × r² (pi fois le rayon au carré)."
+   },
+   {
+    "id": "gk-ms-hard-06",
+    "question": "About how long does sunlight take to reach the Earth?",
+    "questionFr": "Combien de temps la lumière du Soleil met-elle environ pour atteindre la Terre ?",
+    "answer": "About 8 minutes.",
+    "answerFr": "Environ 8 minutes."
+   },
+   {
+    "id": "gk-ms-hard-07",
+    "question": "How much is 2 to the power of 10?",
+    "questionFr": "Combien fait 2 puissance 10 ?",
+    "answer": "1,024.",
+    "answerFr": "1 024."
+   },
+   {
+    "id": "gk-ms-hard-08",
+    "question": "Which part of a cell contains the DNA?",
+    "questionFr": "Quelle partie de la cellule contient l'ADN ?",
+    "answer": "The nucleus.",
+    "answerFr": "Le noyau."
+   },
+   {
+    "id": "gk-ms-hard-09",
+    "question": "What is the sum of the angles of a triangle?",
+    "questionFr": "Quelle est la somme des angles d'un triangle ?",
+    "answer": "180°.",
+    "answerFr": "180°."
+   },
+   {
+    "id": "gk-ms-hard-10",
+    "question": "What is the most common gas in the Earth's atmosphere?",
+    "questionFr": "Quel est le gaz le plus présent dans l'atmosphère terrestre ?",
+    "answer": "Nitrogen (about 78%).",
+    "answerFr": "L'azote (environ 78 %)."
+   },
+   {
+    "id": "gk-ms-hard-11",
+    "question": "Solve: 3x + 5 = 20. What is x?",
+    "questionFr": "Résous : 3x + 5 = 20. Combien vaut x ?",
+    "answer": "x = 5.",
+    "answerFr": "x = 5."
+   },
+   {
+    "id": "gk-ms-hard-12",
+    "question": "Who discovered penicillin in 1928?",
+    "questionFr": "Qui a découvert la pénicilline en 1928 ?",
+    "answer": "Alexander Fleming.",
+    "answerFr": "Alexander Fleming."
+   },
+   {
+    "id": "gk-ms-hard-13",
+    "question": "What is the approximate speed of light?",
+    "questionFr": "Quelle est la vitesse approximative de la lumière ?",
+    "answer": "About 300,000 km per second.",
+    "answerFr": "Environ 300 000 km par seconde."
+   },
+   {
+    "id": "gk-ms-hard-14",
+    "question": "What is a prime number? Give the first three.",
+    "questionFr": "Qu'est-ce qu'un nombre premier ? Donne les trois premiers.",
+    "answer": "A number that can only be divided by 1 and itself: 2, 3, 5.",
+    "answerFr": "Un nombre divisible seulement par 1 et par lui-même : 2, 3, 5."
+   },
+   {
+    "id": "gk-ms-hard-15",
+    "question": "What does the Pythagorean theorem say?",
+    "questionFr": "Que dit le théorème de Pythagore ?",
+    "answer": "In a right triangle, a² + b² = c² (c is the hypotenuse).",
+    "answerFr": "Dans un triangle rectangle, a² + b² = c² (c est l'hypoténuse)."
+   },
+   {
+    "id": "gk-ms-hard-16",
+    "question": "Which French scientist created a vaccine against rabies?",
+    "questionFr": "Quel scientifique français a créé un vaccin contre la rage ?",
+    "answer": "Louis Pasteur.",
+    "answerFr": "Louis Pasteur."
+   },
+   {
+    "id": "gk-ms-hard-17",
+    "question": "What is the chemical formula of table salt?",
+    "questionFr": "Quelle est la formule chimique du sel de table ?",
+    "answer": "NaCl (sodium chloride).",
+    "answerFr": "NaCl (chlorure de sodium)."
+   },
+   {
+    "id": "gk-ms-hard-18",
+    "question": "What is 15% of 200?",
+    "questionFr": "Combien font 15 % de 200 ?",
+    "answer": "30.",
+    "answerFr": "30."
+   },
+   {
+    "id": "gk-ms-hard-19",
+    "question": "Which force keeps the planets in orbit around the Sun?",
+    "questionFr": "Quelle force maintient les planètes en orbite autour du Soleil ?",
+    "answer": "Gravity.",
+    "answerFr": "La gravité (gravitation)."
+   },
+   {
+    "id": "gk-ms-hard-20",
+    "question": "Which scientist won two Nobel Prizes, in physics and in chemistry?",
+    "questionFr": "Quelle scientifique a reçu deux prix Nobel, en physique et en chimie ?",
+    "answer": "Marie Curie.",
+    "answerFr": "Marie Curie."
+   }
+  ]
+ },
+ "marketing": {
+  "easy": [
+   {
+    "id": "gk-lo-easy-01",
+    "question": "How many players of one football (soccer) team are on the field?",
+    "questionFr": "Combien de joueurs d'une équipe de football sont sur le terrain ?",
+    "answer": "11.",
+    "answerFr": "11."
+   },
+   {
+    "id": "gk-lo-easy-02",
+    "question": "Which colour do you get when you mix red and yellow?",
+    "questionFr": "Quelle couleur obtient-on en mélangeant du rouge et du jaune ?",
+    "answer": "Orange.",
+    "answerFr": "L'orange."
+   },
+   {
+    "id": "gk-lo-easy-03",
+    "question": "Which Disney film features a snowman called Olaf?",
+    "questionFr": "Quel film Disney met en scène un bonhomme de neige appelé Olaf ?",
+    "answer": "Frozen (La Reine des neiges).",
+    "answerFr": "La Reine des neiges."
+   },
+   {
+    "id": "gk-lo-easy-04",
+    "question": "In which sport do you use a racket and a shuttlecock?",
+    "questionFr": "Dans quel sport utilise-t-on une raquette et un volant ?",
+    "answer": "Badminton.",
+    "answerFr": "Le badminton."
+   },
+   {
+    "id": "gk-lo-easy-05",
+    "question": "How many strings does a classic guitar have?",
+    "questionFr": "Combien de cordes a une guitare classique ?",
+    "answer": "6.",
+    "answerFr": "6."
+   },
+   {
+    "id": "gk-lo-easy-06",
+    "question": "What is the name of Nintendo's famous plumber?",
+    "questionFr": "Comment s'appelle le célèbre plombier de Nintendo ?",
+    "answer": "Mario.",
+    "answerFr": "Mario."
+   },
+   {
+    "id": "gk-lo-easy-07",
+    "question": "In chess, which piece can only move diagonally?",
+    "questionFr": "Aux échecs, quelle pièce se déplace uniquement en diagonale ?",
+    "answer": "The bishop.",
+    "answerFr": "Le fou."
+   },
+   {
+    "id": "gk-lo-easy-08",
+    "question": "How many cards are there in a standard deck, without jokers?",
+    "questionFr": "Combien de cartes y a-t-il dans un jeu classique, sans les jokers ?",
+    "answer": "52.",
+    "answerFr": "52."
+   },
+   {
+    "id": "gk-lo-easy-09",
+    "question": "Which instrument has black and white keys?",
+    "questionFr": "Quel instrument a des touches noires et blanches ?",
+    "answer": "The piano.",
+    "answerFr": "Le piano."
+   },
+   {
+    "id": "gk-lo-easy-10",
+    "question": "Which city hosted the 2024 Olympic Games?",
+    "questionFr": "Quelle ville a accueilli les Jeux olympiques de 2024 ?",
+    "answer": "Paris.",
+    "answerFr": "Paris."
+   },
+   {
+    "id": "gk-lo-easy-11",
+    "question": "What is the main ingredient of guacamole?",
+    "questionFr": "Quel est l'ingrédient principal du guacamole ?",
+    "answer": "Avocado.",
+    "answerFr": "L'avocat."
+   },
+   {
+    "id": "gk-lo-easy-12",
+    "question": "How many rings are there on the Olympic flag?",
+    "questionFr": "Combien d'anneaux y a-t-il sur le drapeau olympique ?",
+    "answer": "5.",
+    "answerFr": "5."
+   },
+   {
+    "id": "gk-lo-easy-13",
+    "question": "Which school of magic does Harry Potter go to?",
+    "questionFr": "Dans quelle école de sorcellerie va Harry Potter ?",
+    "answer": "Hogwarts (Poudlard).",
+    "answerFr": "Poudlard."
+   },
+   {
+    "id": "gk-lo-easy-14",
+    "question": "In which sport can you score a « try »?",
+    "questionFr": "Dans quel sport peut-on marquer un « essai » ?",
+    "answer": "Rugby.",
+    "answerFr": "Le rugby."
+   },
+   {
+    "id": "gk-lo-easy-15",
+    "question": "Which thin pancakes are a speciality of Brittany?",
+    "questionFr": "Quelles fines galettes sont une spécialité de Bretagne ?",
+    "answer": "Crêpes.",
+    "answerFr": "Les crêpes."
+   },
+   {
+    "id": "gk-lo-easy-16",
+    "question": "Which famous bike race takes place every July in France?",
+    "questionFr": "Quelle célèbre course cycliste a lieu chaque juillet en France ?",
+    "answer": "The Tour de France.",
+    "answerFr": "Le Tour de France."
+   },
+   {
+    "id": "gk-lo-easy-17",
+    "question": "Which famous mouse did Walt Disney create?",
+    "questionFr": "Quelle célèbre souris Walt Disney a-t-il créée ?",
+    "answer": "Mickey Mouse.",
+    "answerFr": "Mickey."
+   },
+   {
+    "id": "gk-lo-easy-18",
+    "question": "How many faces does a standard die have?",
+    "questionFr": "Combien de faces a un dé classique ?",
+    "answer": "6.",
+    "answerFr": "6."
+   },
+   {
+    "id": "gk-lo-easy-19",
+    "question": "Which comic book hero has a little white dog called Snowy (Milou)?",
+    "questionFr": "Quel héros de bande dessinée a un petit chien blanc appelé Milou ?",
+    "answer": "Tintin.",
+    "answerFr": "Tintin."
+   },
+   {
+    "id": "gk-lo-easy-20",
+    "question": "Which fruit is used to make wine?",
+    "questionFr": "Avec quel fruit fabrique-t-on le vin ?",
+    "answer": "Grapes.",
+    "answerFr": "Le raisin."
+   }
+  ],
+  "hard": [
+   {
+    "id": "gk-lo-hard-01",
+    "question": "Who painted the « Mona Lisa »?",
+    "questionFr": "Qui a peint « La Joconde » ?",
+    "answer": "Leonardo da Vinci.",
+    "answerFr": "Léonard de Vinci."
+   },
+   {
+    "id": "gk-lo-hard-02",
+    "question": "In which country were the first modern Olympic Games held in 1896?",
+    "questionFr": "Dans quel pays ont eu lieu les premiers Jeux olympiques modernes en 1896 ?",
+    "answer": "Greece (Athens).",
+    "answerFr": "En Grèce (à Athènes)."
+   },
+   {
+    "id": "gk-lo-hard-03",
+    "question": "Who composed « The Four Seasons »?",
+    "questionFr": "Qui a composé « Les Quatre Saisons » ?",
+    "answer": "Antonio Vivaldi.",
+    "answerFr": "Antonio Vivaldi."
+   },
+   {
+    "id": "gk-lo-hard-04",
+    "question": "How many players of one rugby union team are on the field?",
+    "questionFr": "Combien de joueurs d'une équipe de rugby à XV sont sur le terrain ?",
+    "answer": "15.",
+    "answerFr": "15."
+   },
+   {
+    "id": "gk-lo-hard-05",
+    "question": "Which band sang « Bohemian Rhapsody »?",
+    "questionFr": "Quel groupe a chanté « Bohemian Rhapsody » ?",
+    "answer": "Queen.",
+    "answerFr": "Queen."
+   },
+   {
+    "id": "gk-lo-hard-06",
+    "question": "Which round cheese from Normandy is sold in a wooden box?",
+    "questionFr": "Quel fromage rond de Normandie est vendu dans une boîte en bois ?",
+    "answer": "Camembert.",
+    "answerFr": "Le camembert."
+   },
+   {
+    "id": "gk-lo-hard-07",
+    "question": "Who painted « The Starry Night »?",
+    "questionFr": "Qui a peint « La Nuit étoilée » ?",
+    "answer": "Vincent van Gogh.",
+    "answerFr": "Vincent van Gogh."
+   },
+   {
+    "id": "gk-lo-hard-08",
+    "question": "In which film saga do characters say « May the Force be with you »?",
+    "questionFr": "Dans quelle saga de films dit-on « Que la Force soit avec toi » ?",
+    "answer": "Star Wars.",
+    "answerFr": "Star Wars."
+   },
+   {
+    "id": "gk-lo-hard-09",
+    "question": "How many squares are there on a chessboard?",
+    "questionFr": "Combien de cases y a-t-il sur un échiquier ?",
+    "answer": "64.",
+    "answerFr": "64."
+   },
+   {
+    "id": "gk-lo-hard-10",
+    "question": "Which country has won the most FIFA World Cups?",
+    "questionFr": "Quel pays a gagné le plus de Coupes du monde de football ?",
+    "answer": "Brazil (5 titles).",
+    "answerFr": "Le Brésil (5 titres)."
+   },
+   {
+    "id": "gk-lo-hard-11",
+    "question": "Who directed the film « Jurassic Park » (1993)?",
+    "questionFr": "Qui a réalisé le film « Jurassic Park » (1993) ?",
+    "answer": "Steven Spielberg.",
+    "answerFr": "Steven Spielberg."
+   },
+   {
+    "id": "gk-lo-hard-12",
+    "question": "Which dance comes from Argentina?",
+    "questionFr": "Quelle danse vient d'Argentine ?",
+    "answer": "The tango.",
+    "answerFr": "Le tango."
+   },
+   {
+    "id": "gk-lo-hard-13",
+    "question": "Which Paris museum has a glass pyramid at its entrance?",
+    "questionFr": "Quel musée de Paris a une pyramide de verre à son entrée ?",
+    "answer": "The Louvre.",
+    "answerFr": "Le Louvre."
+   },
+   {
+    "id": "gk-lo-hard-14",
+    "question": "Which French singer, nicknamed « La Môme », sang « La Vie en rose »?",
+    "questionFr": "Quelle chanteuse française, surnommée « la Môme », a chanté « La Vie en rose » ?",
+    "answer": "Édith Piaf.",
+    "answerFr": "Édith Piaf."
+   },
+   {
+    "id": "gk-lo-hard-15",
+    "question": "In which sport is the Stanley Cup awarded?",
+    "questionFr": "Dans quel sport remporte-t-on la coupe Stanley ?",
+    "answer": "Ice hockey.",
+    "answerFr": "Le hockey sur glace."
+   },
+   {
+    "id": "gk-lo-hard-16",
+    "question": "Which composer kept writing music after becoming deaf, including his 9th Symphony?",
+    "questionFr": "Quel compositeur a continué à composer, dont sa 9e symphonie, après être devenu sourd ?",
+    "answer": "Ludwig van Beethoven.",
+    "answerFr": "Ludwig van Beethoven."
+   },
+   {
+    "id": "gk-lo-hard-17",
+    "question": "Which Japanese art consists of folding paper?",
+    "questionFr": "Quel art japonais consiste à plier du papier ?",
+    "answer": "Origami.",
+    "answerFr": "L'origami."
+   },
+   {
+    "id": "gk-lo-hard-18",
+    "question": "How long is a marathon?",
+    "questionFr": "Quelle est la distance d'un marathon ?",
+    "answer": "42.195 km.",
+    "answerFr": "42,195 km."
+   },
+   {
+    "id": "gk-lo-hard-19",
+    "question": "Who is Astérix's big best friend who fell into the magic potion?",
+    "questionFr": "Qui est le grand ami d'Astérix, tombé dans la potion magique ?",
+    "answer": "Obélix.",
+    "answerFr": "Obélix."
+   },
+   {
+    "id": "gk-lo-hard-20",
+    "question": "Who wrote the « Harry Potter » books?",
+    "questionFr": "Qui a écrit les livres « Harry Potter » ?",
+    "answer": "J. K. Rowling.",
+    "answerFr": "J. K. Rowling."
+   }
+  ]
+ },
+ "battle": {
+  "web": [
+   {
+    "question": "What is the French word for « cat »?",
+    "questionFr": "Comment dit-on « cat » en français ?",
+    "answer": "« Chat ».",
+    "answerFr": "Un chat."
+   },
+   {
+    "question": "Complete in French: « Bonjour, comment … ? »",
+    "questionFr": "Complète : « Bonjour, comment … ? »",
+    "answer": "« … ça va ».",
+    "answerFr": "… ça va."
+   },
+   {
+    "question": "What is the opposite of the French word « oui »?",
+    "questionFr": "Quel est le contraire de « oui » ?",
+    "answer": "« Non ».",
+    "answerFr": "Non."
+   }
+  ],
+  "cyber": [
+   {
+    "question": "On which continent is France?",
+    "questionFr": "Sur quel continent se trouve la France ?",
+    "answer": "Europe.",
+    "answerFr": "L'Europe."
+   },
+   {
+    "question": "What is the capital of Germany?",
+    "questionFr": "Quelle est la capitale de l'Allemagne ?",
+    "answer": "Berlin.",
+    "answerFr": "Berlin."
+   },
+   {
+    "question": "Which country is famous for kangaroos?",
+    "questionFr": "Quel pays est célèbre pour ses kangourous ?",
+    "answer": "Australia.",
+    "answerFr": "L'Australie."
+   }
+  ],
+  "design": [
+   {
+    "question": "How much is 5 + 5?",
+    "questionFr": "Combien font 5 + 5 ?",
+    "answer": "10.",
+    "answerFr": "10."
+   },
+   {
+    "question": "How many days are there in a week?",
+    "questionFr": "Combien y a-t-il de jours dans une semaine ?",
+    "answer": "7.",
+    "answerFr": "7."
+   },
+   {
+    "question": "How many hours are there in a day?",
+    "questionFr": "Combien y a-t-il d'heures dans une journée ?",
+    "answer": "24.",
+    "answerFr": "24."
+   }
+  ],
+  "marketing": [
+   {
+    "question": "Which sport does Kylian Mbappé play?",
+    "questionFr": "Quel sport pratique Kylian Mbappé ?",
+    "answer": "Football (soccer).",
+    "answerFr": "Le football."
+   },
+   {
+    "question": "How many wheels does a bicycle have?",
+    "questionFr": "Combien de roues a un vélo ?",
+    "answer": "2.",
+    "answerFr": "2."
+   },
+   {
+    "question": "Which animal says « meow »?",
+    "questionFr": "Quel animal fait « miaou » ?",
+    "answer": "A cat.",
+    "answerFr": "Le chat."
+   }
+  ]
+ }
+}

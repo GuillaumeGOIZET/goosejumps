@@ -3,6 +3,8 @@
    Toutes les valeurs « à régler » sont en haut du fichier.
    ========================================================= */
 
+import { t } from './i18n.js';
+
 // ---------- Réglages (valeurs provisoires, faciles à changer) ----------
 
 export const FINISH = 45;          // numéro de la case FINISH (plateau final : 44 cases + START + FINISH)
@@ -47,15 +49,54 @@ export const EFFECTS = {
 // Les 4 catégories de questions
 export const CATEGORIES = ['web', 'cyber', 'design', 'marketing'];
 
+// ---------- Modes de jeu ----------
+// Même plateau et mêmes couleurs de cases : seuls les noms des catégories
+// et les questions changent.
+//   web (bleu)       : Code            | Français
+//   cyber (rose)     : Cyber Security  | Histoire-Géo
+//   design (violet)  : Design          | Maths / Sciences
+//   marketing (jaune): Marketing       | Loisirs
+export const MODES = {
+  digital: {
+    name: () => t('Digital culture', 'Culture digitale'),
+    labels: { web: () => 'Code', cyber: () => 'Cyber Security', design: () => 'Design', marketing: () => 'Marketing' }
+  },
+  general: {
+    name: () => t('General knowledge', 'Culture générale'),
+    labels: {
+      web: () => t('French', 'Français'),
+      cyber: () => t('History & Geography', 'Histoire-Géo'),
+      design: () => t('Maths & Science', 'Maths / Sciences'),
+      marketing: () => t('Leisure', 'Loisirs')
+    }
+  }
+};
+
+let mode = 'digital'; // mode de la partie en cours (réglé par app.js et l'écran « mode »)
+
+export function setMode(newMode) {
+  mode = MODES[newMode] ? newMode : 'digital';
+}
+
+export function getMode() {
+  return mode;
+}
+
+/** Nom d'une catégorie (web, cyber…) dans le mode de jeu actuel */
+export function categoryLabel(key) {
+  return MODES[mode].labels[key]();
+}
+
 // Libellé affiché, couleur de fond et contour (variables CSS) de chaque type de case.
 // Les clés (web, cyber…) ne changent pas : ce sont elles qu'utilisent
-// questions.json et board.json. Seul le libellé affiché change.
+// questions.json, questions-general.json et board.json.
+// Le libellé des 4 catégories dépend du mode de jeu (get label() le recalcule).
 // Le symbole de Chance / Special est dessiné par spaceMark() dans ui.js.
 export const SPACE_TYPES = {
-  web: { label: 'Code', color: 'var(--web)' },
-  cyber: { label: 'Cyber Security', color: 'var(--cyber)' },
-  design: { label: 'Design', color: 'var(--design)' },
-  marketing: { label: 'Marketing', color: 'var(--marketing)' },
+  web: { get label() { return categoryLabel('web'); }, color: 'var(--web)' },
+  cyber: { get label() { return categoryLabel('cyber'); }, color: 'var(--cyber)' },
+  design: { get label() { return categoryLabel('design'); }, color: 'var(--design)' },
+  marketing: { get label() { return categoryLabel('marketing'); }, color: 'var(--marketing)' },
   chance: { label: 'Chance', color: 'var(--chance)', border: 'var(--chance-border)' },
   special: { label: 'Special', color: 'var(--special)', border: 'var(--special-border)', text: 'var(--special-text)' },
   battle: { label: 'Battle', color: 'var(--battle)', border: 'var(--battle-border)' }
@@ -64,17 +105,19 @@ export const SPACE_TYPES = {
 // ---------- Données (questions, cartes, plateau) ----------
 
 // Rempli au démarrage par loadData()
-export const data = { questions: null, cards: null, board: null };
+// questionsGeneral = questions du mode culture générale (anglais + français)
+export const data = { questions: null, questionsGeneral: null, cards: null, board: null };
 
 export async function loadData() {
-  const files = ['questions', 'cards', 'board'];
+  const files = { questions: 'questions', questionsGeneral: 'questions-general', cards: 'cards', board: 'board' };
+  const names = Object.keys(files);
   const results = await Promise.all(
-    files.map((name) => fetch(`data/${name}.json`).then((res) => {
-      if (!res.ok) throw new Error(`Cannot load data/${name}.json`);
+    names.map((name) => fetch(`data/${files[name]}.json`).then((res) => {
+      if (!res.ok) throw new Error(`Cannot load data/${files[name]}.json`);
       return res.json();
     }))
   );
-  files.forEach((name, i) => { data[name] = results[i]; });
+  names.forEach((name, i) => { data[name] = results[i]; });
   // Vérification : board.json et FINISH doivent décrire le même plateau
   if (data.board.spaces.length !== FINISH + 1) {
     console.warn(`board.json has ${data.board.spaces.length - 1} spaces after START, but FINISH = ${FINISH}.`);
@@ -218,7 +261,17 @@ function drawFrom(pool, used, keyOf) {
 
 /** Question de catégorie (web/cyber/design/marketing) et de niveau (easy/hard) */
 export function drawQuestion(state, category, level) {
-  return drawFrom(data.questions[category][level], state.usedQuestions, (q) => q.id);
+  const bank = state.mode === 'general' ? data.questionsGeneral : data.questions;
+  return drawFrom(bank[category][level], state.usedQuestions, (q) => q.id);
+}
+
+/** Texte d'une question / d'une réponse dans la langue choisie (français s'il existe) */
+export function questionText(q) {
+  return t(q.question, q.questionFr || q.question);
+}
+
+export function answerText(q) {
+  return t(q.answer, q.answerFr || q.answer);
 }
 
 /** Carte Chance ou Special */
@@ -228,6 +281,9 @@ export function drawCard(state, deck) {
 
 /** Question éclair de Battle pour un thème */
 export function drawBattleQuestion(state, theme) {
+  if (state.mode === 'general') {
+    return drawFrom(data.questionsGeneral.battle[theme], state.usedBattle, (q, i) => `gk-${theme}-${i}`);
+  }
   return drawFrom(data.cards.battle[theme], state.usedBattle, (q, i) => `${theme}-${i}`);
 }
 

@@ -1561,3 +1561,59 @@ body:has(.battle) {
   line-height: 1.45;
   color: var(--text-2);
 }
+
+/* ---------- Choix du mode de jeu ---------- */
+.mode-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+  padding: 18px;
+  border-radius: var(--r-xl);
+  border: var(--b) solid var(--ink);
+  background: var(--surface);
+  color: var(--text);
+  text-align: left;
+  font-family: var(--font-body);
+  box-shadow: 0 var(--lift) 0 var(--ink);
+  transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.18s ease;
+}
+
+.mode-card:active {
+  transform: translateY(4px);
+  box-shadow: 0 3px 0 var(--ink);
+}
+
+/* Mode de la partie précédente : entouré de blanc */
+.mode-card.is-selected {
+  border-color: var(--text);
+}
+
+.mode-card__name {
+  font-family: var(--font-title);
+  font-size: 28px;
+  line-height: 1.1;
+  color: var(--accent);
+}
+
+.mode-card__text {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--text-2);
+}
+
+.mode-card__pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .mode-card:hover:not(:active) {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 0 var(--ink);
+  }
+}

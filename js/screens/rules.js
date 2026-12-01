@@ -4,7 +4,7 @@
    cet écran se met à jour tout seul.
    ========================================================= */
 
-import { FINISH, MIN_PLAYERS, MAX_PLAYERS, TIMER_SECONDS, MOVES, BATTLE_WIN_MOVE, CATEGORIES, SPACE_TYPES } from '../game.js';
+import { FINISH, MIN_PLAYERS, MAX_PLAYERS, TIMER_SECONDS, MOVES, BATTLE_WIN_MOVE, CATEGORIES, SPACE_TYPES, getMode } from '../game.js';
 import { backButton, bindActions, spaces } from '../ui.js';
 import { t } from '../i18n.js';
 
@@ -17,6 +17,8 @@ const duration = (s) => (s % 60 === 0
 
 // Les règles sont recalculées à chaque affichage (selon la langue choisie)
 function rules() {
+  // En culture digitale (English Game), on répond en anglais
+  const digital = getMode() !== 'general';
   return [
     {
       title: t('Get ready', 'Préparez-vous'),
@@ -46,9 +48,9 @@ function rules() {
       title: CATEGORIES.map((c) => SPACE_TYPES[c].label).join(' · '), // Code · Cyber Security · Design · Marketing
       color: 'var(--web)',
       text: t(
-        `Pick Easy or Hard. You have ${duration(TIMER_SECONDS)} to answer out loud, in English. The other players judge your answer.
+        `Pick Easy or Hard. You have ${duration(TIMER_SECONDS)} to answer out loud${digital ? ', in English' : ''}. The other players judge your answer.
           Easy: ${signed(MOVES.easy.right)} / ${signed(MOVES.easy.wrong)}. Hard: ${signed(MOVES.hard.right)} / ${signed(MOVES.hard.wrong)}.`,
-        `Choisissez Easy ou Hard. Vous avez ${duration(TIMER_SECONDS)} pour répondre à voix haute, en anglais. Les autres joueurs jugent votre réponse.
+        `Choisissez Easy ou Hard. Vous avez ${duration(TIMER_SECONDS)} pour répondre à voix haute${digital ? ', en anglais' : ''}. Les autres joueurs jugent votre réponse.
           Easy : ${signed(MOVES.easy.right)} / ${signed(MOVES.easy.wrong)}. Hard : ${signed(MOVES.hard.right)} / ${signed(MOVES.hard.wrong)}.`
       )
     },
@@ -64,8 +66,8 @@ function rules() {
       title: 'Battle',
       color: 'var(--accent)',
       text: t(
-        `Challenge a player and pick a theme. First to shout the right answer in English wins and moves forward ${spaces(BATTLE_WIN_MOVE)}.`,
-        `Défiez un joueur et choisissez un thème. Le premier qui crie la bonne réponse en anglais gagne et avance de ${spaces(BATTLE_WIN_MOVE)}.`
+        `Challenge a player and pick a theme. First to shout the right answer${digital ? ' in English' : ''} wins and moves forward ${spaces(BATTLE_WIN_MOVE)}.`,
+        `Défiez un joueur et choisissez un thème. Le premier qui crie la bonne réponse${digital ? ' en anglais' : ''} gagne et avance de ${spaces(BATTLE_WIN_MOVE)}.`
       )
     },
     {
