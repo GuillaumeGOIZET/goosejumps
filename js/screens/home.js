@@ -9,7 +9,7 @@ import { soundButton } from '../sound.js';
 import { installButton } from '../install.js';
 import { attachMascot } from '../mascot.js';
 import { t, getLang, setLang } from '../i18n.js';
-import { CATEGORIES, SPACE_TYPES } from '../game.js';
+import { MODES } from '../game.js';
 
 export function render(root, app) {
   const inProgress = hasGameInProgress(app.state);
@@ -42,7 +42,9 @@ export function render(root, app) {
     </button>
 
     <div class="home__pills">
-      ${CATEGORIES.map((c) => `<span class="pill" style="--c: ${SPACE_TYPES[c].color}">${SPACE_TYPES[c].label.toUpperCase()}</span>`).join('')}
+      <!-- Les deux modes de jeu (le choix se fait au début de la partie) -->
+      <span class="pill home__mode-pill" style="--c: var(--web)">${MODES.digital.name().toUpperCase()}</span>
+      <span class="pill home__mode-pill" style="--c: var(--marketing)">${MODES.general.name().toUpperCase()}</span>
     </div>
 
     <div class="spacer"></div>

@@ -241,6 +241,13 @@
   to { translate: 0 10px; }
 }
 
+/* Pastilles « Culture digitale » / « Culture générale » : un peu plus grandes */
+.home__mode-pill {
+  padding: 6px 10px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
 .home__pills {
   display: flex;
   flex-wrap: wrap;
