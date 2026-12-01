@@ -57,6 +57,8 @@ export function render(root, app) {
   // et ce sont les autres joueurs qui en choisissent une
   const onStart = player.position <= 0;
   const name = esc(player.name);
+  // Plateau 3D dans l'app : l'app sait sur quelle case est l'oie, plus besoin de choisir
+  const virtual = state.board === 'virtual';
 
   // Variables CSS d'un type de case (fond, contour, texte)
   const tileStyle = (info) => `--c: ${info.color}${info.border ? `; --bd: ${info.border}` : ''}${info.text ? `; --fg: ${info.text}` : ''}`;
@@ -72,6 +74,25 @@ export function render(root, app) {
             style="${tileStyle(info)}" data-action="pick" data-type="${type}"
             ${disabled ? 'disabled' : ''} ${selected ? 'aria-describedby="suggestion"' : ''}>${text}</button>`;
   }).join('');
+
+  // Plateau 3D : un seul bouton pour jouer la case (ou, sur START, les 4 catégories)
+  function virtualHTML() {
+    if (onStart) {
+      return `
+      <div class="types">
+        ${landingHTML()}
+        <span class="label">${t('Category for ', 'Catégorie pour ') + name}</span>
+        <div class="types__grid">${typeButtons.split('</button>').filter((b) => CATEGORIES.some((c) => b.includes(`data-type="${c}"`))).map((b) => b + '</button>').join('')}</div>
+      </div>`;
+    }
+    const info = SPACE_TYPES[suggested];
+    return `
+    <div class="types">
+      <p class="hint hint--center">${t(`${name}'s goose is on space ${player.position}: <strong>${info.label}</strong>`, `L’oie de ${name} est sur la case ${player.position} : <strong>${info.label}</strong>`)}</p>
+      <button type="button" class="type-btn type-btn--play${suggested === 'battle' ? ' type-btn--battle' : ''}" style="${tileStyle(info)}"
+              data-action="pick" data-type="${suggested}">${t('PLAY THIS SPACE', 'JOUER LA CASE')} · ${suggested === 'battle' ? 'VS · Battle' : info.label}</button>
+    </div>`;
+  }
 
   // Encadré « Ana landed on space 5, a Code space. Tap Code below. »
   function landingHTML() {
@@ -111,7 +132,11 @@ export function render(root, app) {
       </div>
     </div>
 
-    ${raceTrack(state, player.id)}
+    ${virtual
+      ? `<div class="board3d" role="img" aria-label="${t('3D board', 'Plateau 3D')}">
+           <button type="button" class="chip board3d__view" data-board-view>${t('WHOLE BOARD', 'TOUT LE PLATEAU')}</button>
+         </div>`
+      : raceTrack(state, player.id)}
 
     <div class="turn-banner">
       <div class="turn-banner__avatar">
@@ -134,7 +159,7 @@ export function render(root, app) {
       </div>
       <div class="spacer"></div>
       <button type="button" class="btn" data-action="skip">${t('NEXT PLAYER', 'JOUEUR SUIVANT')}</button>
-    ` : `
+    ` : virtual ? virtualHTML() : `
       <div class="types">
         ${landingHTML()}
         <span class="label">${onStart ? t('Category for ', 'Catégorie pour ') + name : t('What colour is your space?', 'Quelle est la couleur de ta case ?')}</span>
@@ -174,4 +199,30 @@ export function render(root, app) {
       app.go('turn');
     }
   });
+
+  // ---------- Plateau 3D (chargé seulement si on en a besoin) ----------
+  if (!virtual) return undefined;
+  const container = root.querySelector('.board3d');
+  let unmount = null;
+  let left = false;
+  import('../board3d.js').then(async (board) => {
+    if (left) return;
+    if (!board.isSupported()) {
+      container.innerHTML = `<p class="hint hint--center board3d__error">${t('3D is not available on this device.', 'La 3D n’est pas disponible sur cet appareil.')}</p>`;
+      return;
+    }
+    unmount = await board.mount(container, app, player.id);
+    if (left) unmount();
+    // Bouton « tout le plateau » / « suivre »
+    const viewButton = container.querySelector('[data-board-view]');
+    viewButton.addEventListener('click', () => {
+      viewButton.textContent = board.viewLabel(board.toggleOverview());
+    });
+  }).catch((error) => console.error('3D board:', error));
+
+  // Nettoyage quand on quitte l'écran
+  return () => {
+    left = true;
+    if (unmount) unmount();
+  };
 }

@@ -24,6 +24,7 @@ Puis ouvrir http://localhost:8080 et passer en vue mobile dans les DevTools (390
 | Je veux…                                         | Fichier |
 |--------------------------------------------------|---------|
 | Changer les points (Easy/Hard, Battle), le timer, la case FINISH | `js/game.js` (constantes en haut) |
+| Régler le plateau 3D (taille, sauts, caméra)      | Réglages en haut de `js/board3d.js` (Three.js 0.170 dans `assets/vendor/`, licence MIT) |
 | Modifier une question de culture générale         | `data/questions-general.json` (anglais + français) |
 | Renommer une catégorie d'un mode de jeu           | `MODES` en haut de `js/game.js` |
 | Modifier ou ajouter une carte Chance / Special    | `data/cards.json` (garder le champ `effect`) |

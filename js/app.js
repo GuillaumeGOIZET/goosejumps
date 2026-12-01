@@ -91,7 +91,7 @@ export const app = {
 
   /** Nouvelle partie : on garde les joueurs (prénoms, oies) et le dernier mode, on remet tout à zéro */
   newGame() {
-    app.state = createState(app.state.players, app.state.mode);
+    app.state = createState(app.state.players, app.state.mode, app.state.board);
     app.save();
     app.go('mode'); // choix : culture digitale ou culture générale
   }

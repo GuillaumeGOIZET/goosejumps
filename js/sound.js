@@ -206,6 +206,8 @@ export const sfx = {
   pop: () => play((t) => tone(t, 380, { type: 'sine', dur: 0.16, vol: 0.45, to: 1100 })),
   remove: () => play((t) => tone(t, 700, { type: 'sine', dur: 0.2, vol: 0.4, to: 180 })),
   honk: (pitch = 1) => play((t) => honk(t, pitch)),
+  // Une oie saute d'une case à l'autre sur le plateau 3D
+  hop: () => play((t) => tone(t, 420, { type: 'sine', dur: 0.09, vol: 0.22, to: 760 })),
   // Coup sur l'oie de l'accueil : « bop » sec
   bop: () => play((t) => {
     noise(t, { dur: 0.07, vol: 0.5, freq: 900, q: 1.2 });

@@ -7,7 +7,7 @@
    augmenter CACHE_VERSION pour que les téléphones récupèrent la nouvelle version.
    ========================================================= */
 
-const CACHE_VERSION = 'v24';
+const CACHE_VERSION = 'v25';
 const CACHE_NAME = 'goose-jumps-' + CACHE_VERSION;
 
 // Tous les fichiers nécessaires pour jouer hors-ligne
@@ -32,6 +32,8 @@ const APP_FILES = [
   'js/install.js',
   'js/mascot.js',
   'js/i18n.js',
+  'js/board3d.js',
+  'assets/vendor/three.module.min.js',
   'js/screens/home.js',
   'js/screens/mode.js',
   'js/screens/rules.js',
@@ -58,6 +60,10 @@ const APP_FILES = [
   'assets/gooses/sir-honk.webp',
   'assets/gooses/sir-honk-head.webp',
   'assets/gooses/sir-honk-solo.webp',
+  'assets/gooses/zippy-solo.webp',
+  'assets/gooses/daisy-solo.webp',
+  'assets/gooses/bowie-solo.webp',
+  'assets/gooses/queenie-solo.webp',
   'assets/gooses/zippy.webp',
   'assets/gooses/zippy-head.webp',
   'assets/gooses/daisy.webp',

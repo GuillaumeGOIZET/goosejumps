@@ -41,6 +41,7 @@ export function render(root, app) {
   let timer = null;
 
   function draw() {
+    const virtual = state.board === 'virtual'; // plateau 3D : pas de pion à poser
     const players = state.players;
     const rolls = state.rolls;
     const next = nextRoller(players, rolls);
@@ -89,11 +90,11 @@ export function render(root, app) {
         ${t(`
         <li>Each player <strong>rolls the die once</strong>.</li>
         <li>The <strong>highest roll plays first</strong>, then the others in order. Ties roll again.</li>
-        <li>Your roll is your first move: <strong>put your goose on that space</strong> of the board (roll 4 → space 4).</li>
+        <li>Your roll is your first move: ${virtual ? '<strong>your goose starts on that space</strong>' : '<strong>put your goose on that space</strong> of the board'} (roll 4 → space 4).</li>
         <li>After this, <strong>no more dice!</strong> You move by answering questions.</li>`, `
         <li>Chaque joueur <strong>lance le dé une fois</strong>.</li>
         <li>Le <strong>plus haut score commence</strong>, puis les autres dans l’ordre. En cas d’égalité, on relance.</li>
-        <li>Ton score est ta première avancée : <strong>pose ton oie sur cette case</strong> du plateau (4 → case 4).</li>
+        <li>Ton score est ta première avancée : ${virtual ? '<strong>ton oie part de cette case</strong>' : '<strong>pose ton oie sur cette case</strong> du plateau'} (4 → case 4).</li>
         <li>Ensuite, <strong>plus de dé !</strong> Tu avances en répondant aux questions.</li>`)}
       </ol>
 
@@ -107,11 +108,13 @@ export function render(root, app) {
           <p class="die-zone__text">${rolling ? t('Rolling…', 'Lancer…') : t(`${esc(lastRoller.name)} rolled ${shownValue}!`, `${esc(lastRoller.name)} a fait ${shownValue} !`)}</p>
           ${rolling ? '' : (rolls[lastRollerId] || []).length > 1
             ? `<p class="die-zone__move">${t(`Tie-break roll: it only decides the order. ${esc(lastRoller.name)}'s goose stays on <strong>space ${rolls[lastRollerId][0]}</strong>.`, `Lancer de départage : il sert seulement à l’ordre. L’oie de ${esc(lastRoller.name)} reste sur la <strong>case ${rolls[lastRollerId][0]}</strong>.`)}</p>`
-            : `<p class="die-zone__move">${t(`Put ${esc(lastRoller.name)}'s goose on <strong>space ${shownValue}</strong> of the board.`, `Pose l’oie de ${esc(lastRoller.name)} sur la <strong>case ${shownValue}</strong> du plateau.`)}</p>`}` : ''}
+            : `<p class="die-zone__move">${(virtual
+              ? t(`${esc(lastRoller.name)}'s goose starts on <strong>space ${shownValue}</strong>.`, `L’oie de ${esc(lastRoller.name)} part de la <strong>case ${shownValue}</strong>.`)
+              : t(`Put ${esc(lastRoller.name)}'s goose on <strong>space ${shownValue}</strong> of the board.`, `Pose l’oie de ${esc(lastRoller.name)} sur la <strong>case ${shownValue}</strong> du plateau.`))}</p>`}` : ''}
       </div>
 
       ${done
-        ? `<p class="hint hint--center">${t('All set! Check that every goose is on its space, then start.', 'C’est prêt ! Vérifiez que chaque oie est sur sa case, puis commencez.')}</p>
+        ? `<p class="hint hint--center">${virtual ? t('All set! Start the game.', 'C’est prêt ! Commencez la partie.') : t('All set! Check that every goose is on its space, then start.', 'C’est prêt ! Vérifiez que chaque oie est sur sa case, puis commencez.')}</p>
            <button type="button" class="btn" data-action="start">${t('START THE GAME', 'COMMENCER LA PARTIE')}</button>`
         : rolling
           ? `<button type="button" class="btn" disabled>${t('ROLLING…', 'LANCER…')}</button>`
@@ -166,6 +169,7 @@ export function render(root, app) {
       state.round = 1;
       state.winnerId = null;
       state.phase = 'playing';
+      state.boardShown = {}; // plateau 3D : les oies partent de START et sautent jusqu'à leur case
       app.save();
       sfx.start();
       app.go('turn');

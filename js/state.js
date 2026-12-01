@@ -49,7 +49,7 @@ function migrate(saved) {
 }
 
 /** État d'une partie neuve. On peut garder les joueurs de la partie précédente. */
-export function createState(previousPlayers = null, mode = 'digital') {
+export function createState(previousPlayers = null, mode = 'digital', board = 'physical') {
   let players;
   if (previousPlayers && previousPlayers.length) {
     players = previousPlayers.map((p) => ({ ...p, position: 0, skipTurns: 0, effects: {} }));
@@ -60,6 +60,7 @@ export function createState(previousPlayers = null, mode = 'digital') {
   return {
     version: VERSION,
     mode,                    // 'digital' (culture digitale) ou 'general' (culture générale)
+    board,                   // 'physical' (plateau imprimé) ou 'virtual' (plateau 3D dans l'app)
     phase: 'setup',
     players,
     nextId: Math.max(...players.map((p) => p.id)) + 1,
@@ -80,6 +81,7 @@ export function loadState() {
     const saved = migrate(JSON.parse(localStorage.getItem(STORAGE_KEY)) || {});
     if (saved && saved.version === VERSION && Array.isArray(saved.players)) {
       if (!saved.mode) saved.mode = 'digital'; // parties sauvegardées avant les modes de jeu
+      if (!saved.board) saved.board = 'physical';
       return saved;
     }
   } catch (error) {

@@ -31,13 +31,26 @@ function modeCard(id, description) {
 }
 
 export function render(root, app) {
+  const boardTab = (value, label) => `
+    <button type="button" class="tab${(app.state.board || 'physical') === value ? ' is-selected' : ''}"
+            data-action="board" data-value="${value}" aria-pressed="${(app.state.board || 'physical') === value}">${label}</button>`;
+
   root.innerHTML = `
   <section class="screen mode">
     <div class="topbar">
       ${backButton('back')}
       <h1>${t('Choose your game', 'Choisis ton jeu')}</h1>
     </div>
-    <p class="hint">${t('Same board, same rules: only the questions change.', 'Même plateau, mêmes règles : seules les questions changent.')}</p>
+    <span class="label" id="board-label">${t('Board', 'Plateau')}</span>
+    <div class="tabs board-choice" role="group" aria-labelledby="board-label">
+      ${boardTab('physical', t('Printed board', 'Plateau imprimé'))}
+      ${boardTab('virtual', t('3D board in the app', 'Plateau 3D dans l’app'))}
+    </div>
+    <p class="hint">${app.state.board === 'virtual'
+      ? t('No printed board needed: the geese move on the 3D board.', 'Pas besoin du plateau imprimé : les oies avancent sur le plateau 3D.')
+      : t('Move your geese on the printed board, the app follows.', 'Déplacez vos oies sur le plateau imprimé, l’app suit.')}</p>
+
+    <span class="label">${t('Questions', 'Questions')}</span>
 
     ${modeCard('digital', t(
       'Questions about the digital world. Answers in English: it’s the English Game!',
@@ -52,6 +65,11 @@ export function render(root, app) {
   bindActions(root, {
     back() {
       app.go('home');
+    },
+    board({ value }) {
+      app.state.board = value;
+      app.save();
+      app.go('mode'); // redessine l'écran avec le nouveau choix
     },
     pick({ value }) {
       app.state.mode = value;

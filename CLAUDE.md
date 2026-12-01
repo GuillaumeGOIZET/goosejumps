@@ -41,6 +41,7 @@ docs/       (maquettes, schéma) → référence uniquement, ne pas servir
 
 1. Les joueurs scannent le QR code et arrivent sur l'**accueil** (Play / Rules).
    Au début d'une nouvelle partie, on choisit le **mode** : culture digitale (Code, Cyber Security, Design, Marketing, en anglais) ou culture générale (Français, Histoire-Géo, Maths / Sciences, Loisirs, en anglais ou en français). Voir `MODES` dans `js/game.js`.
+   On choisit aussi le **plateau** : imprimé (on déplace les pions, l'app suit) ou **3D dans l'app** (`js/board3d.js`, Three.js auto-hébergé dans `assets/vendor/`) pour jouer sans le plateau : l'écran du tour montre le plateau 3D, les oies sautent de case en case et un seul bouton « Play this space » remplace le choix de la couleur.
 2. **Joueurs** : de 2 à 5. Chacun a un prénom et choisit une oie parmi 5 personnages (Sir Honk, Zippy, Daisy, Bowie, Queenie), une oie différente par joueur. Choisir une oie déjà prise échange les oies des deux joueurs.
 3. **Ordre de jeu** : chaque joueur lance le dé numérique une seule fois.
    - Le plus haut score commence, et les autres suivent par ordre décroissant.
